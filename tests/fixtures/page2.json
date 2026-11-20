@@ -1,0 +1,64 @@
+{
+  "message": "success",
+  "status": 200,
+  "data": {
+    "results": [
+      {
+        "recruitmentId": "manual-fixture-0001",
+        "recruitmentName": "Agent 数据清洗与模型评测",
+        "recruitmentStatus": "RUNNING",
+        "projectDisplayId": "A99001",
+        "projectName": "Fixture Agent 数据项目",
+        "projectId": "fixture-project-99001",
+        "itemType": "TEXT",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 30,
+        "paymentStandardMax": 40,
+        "hourlyRateMin": 30,
+        "hourlyRateMax": 50,
+        "workDevices": [
+          "PC",
+          "APP"
+        ],
+        "domains": [
+          "数据标注",
+          "模型评测"
+        ],
+        "applicationCount": 2,
+        "description": "<p>Sanitized example description.</p>",
+        "isLegacy": false,
+        "rowFlag": 1,
+        "tagRequirements": null
+      },
+      {
+        "recruitmentId": "manual-fixture-0002",
+        "recruitmentName": "移动端文本采集",
+        "recruitmentStatus": "PAUSE",
+        "projectDisplayId": "A99002",
+        "projectName": "Fixture 移动端项目",
+        "projectId": "fixture-project-99002",
+        "itemType": "AUDIO",
+        "paymentType": "BY_HOUR",
+        "paymentStandardMin": 20,
+        "paymentStandardMax": 28,
+        "hourlyRateMin": 20,
+        "hourlyRateMax": 28,
+        "workDevices": [
+          "APP"
+        ],
+        "domains": [
+          "语音采集"
+        ],
+        "applicationCount": 7,
+        "description": "<p>Sanitized example description.</p>",
+        "isLegacy": false,
+        "rowFlag": 1,
+        "tagRequirements": "Android"
+      }
+    ],
+    "totalElements": 102,
+    "pageSize": 100,
+    "currentPage": 1,
+    "totalPages": 2
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "base_url": "",
+  "keywords": [
+    "数据",
+    "标注",
+    "评测",
+    "Agent",
+    "爬虫",
+    "采集",
+    "模型",
+    "代码",
+    "算法",
+    "Python",
+    "前端",
+    "后端",
+    "文本",
+    "语料",
+    "清洗",
+    "prompt",
+    "提示词"
+  ],
+  "default_threshold": 25,
+  "snapshot_retention": 30
+}

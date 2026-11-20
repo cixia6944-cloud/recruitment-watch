@@ -1,0 +1,5255 @@
+{
+  "message": "success",
+  "status": 200,
+  "data": {
+    "results": [
+      {
+        "recruitmentId": "a09ea2c33da543dbb58d0eef8a642335",
+        "recruitmentName": "金融+法律的高级专家招募",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "e3988021-9418-464d-833b-7c4cb43c18c9",
+        "projectDisplayId": "A15941",
+        "projectName": "General-Benchmark",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 1000.0,
+        "paymentStandardMax": 1500.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "金融"
+        ],
+        "hourlyRateMin": 300.0,
+        "hourlyRateMax": 500.0,
+        "tagRequirements": [],
+        "applicationCount": 10,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "1ac76879a386c12be34b2e666a626240",
+        "recruitmentName": "STAT城市地名唤醒词录制项目2期 [A16567]",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "ea1b2d59-5c0d-4b4b-b78b-f5721984c827",
+        "projectDisplayId": "A16567",
+        "projectName": "STAT城市地名唤醒词录制项目2期",
+        "itemType": "AUDIO",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.05,
+        "paymentStandardMax": 0.05,
+        "workDevices": [
+          "APP"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 25.0,
+        "tagRequirements": [],
+        "applicationCount": 774,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "3b10805a40920aa1a08c937b8929da2c",
+        "recruitmentName": "日语音频翻译标注转写",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "2",
+        "projectId": "ecc1fe0f-d7ff-4da0-8880-e100cfcbcbe9",
+        "projectDisplayId": "A15152",
+        "projectName": "日本关西方言朗读",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 30.0,
+        "paymentStandardMax": 30.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "语言类"
+        ],
+        "hourlyRateMin": 22.0,
+        "hourlyRateMax": 25.0,
+        "operationalTags": [
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 72,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "98e842896cd3be98df407c53259a76d6",
+        "recruitmentName": "创意、设计与媒体、运营（专家rubric）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 120.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 120.0,
+        "tagRequirements": [],
+        "applicationCount": 51,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "baab33993d4e0760c9b6df791fde7836",
+        "recruitmentName": "视频白模生成判定",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "464fec45-dcc1-4387-b6cb-28c21d7517a9",
+        "projectDisplayId": "A16577",
+        "projectName": "P22150_总需求",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 500.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 70.0,
+        "hourlyRateMax": 150.0,
+        "tagRequirements": [],
+        "applicationCount": 155,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "b38cb3b537dd8fd64c78d636274cee41",
+        "recruitmentName": "ASR转写&切分 - 西班牙语",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "5",
+        "projectId": "5ae874e5-f5f0-41d8-8872-0b0662c33831",
+        "projectDisplayId": "A16148",
+        "projectName": "Joy-海外ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 400.0,
+        "paymentStandardMax": 400.0,
+        "workDevices": [
+          "APP"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 40.0,
+        "hourlyRateMax": 40.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "FAST_APPROVAL"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 56,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "f826df03ad036f7d284db0389c301e4c",
+        "recruitmentName": "游戏质量评审",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "7ead8978-de26-48a5-bbe2-63fd1ca6fafe",
+        "projectDisplayId": "A16553",
+        "projectName": "Aragorn-AC-游戏质量评审",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 300.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 173,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "1cee8a3f76bf28632b77d60e308bd987",
+        "recruitmentName": "语音视频剪辑-音频剪辑+多轨工程编辑",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "838861ce-6587-4b7c-b860-be30a77ed71b",
+        "projectDisplayId": "A16548",
+        "projectName": "语音视频剪辑-音频剪辑+多轨工程编辑",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 55.0,
+        "paymentStandardMax": 90.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "音乐"
+        ],
+        "hourlyRateMin": 55.0,
+        "hourlyRateMax": 90.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "FAST_APPROVAL"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 133,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "a312e34f7d9751931cd5ba1ceccd062b",
+        "recruitmentName": "用户研究与消费者洞察专家",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "15578643-5354-449f-834c-d2ae60bea5ab",
+        "projectDisplayId": "A16517",
+        "projectName": "用户研究与访谈",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 178,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "30a65c00760ff9feec1efe01cec322d4",
+        "recruitmentName": "场景评测集-Agent-数学出题【限985博士】",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "efc40c6d-991c-41e7-9708-3be3978b4b49",
+        "projectDisplayId": "A15690",
+        "projectName": "场景评测集-Agent（出题项目）",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 1000.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "数学"
+        ],
+        "hourlyRateMin": 180.0,
+        "hourlyRateMax": 300.0,
+        "tagRequirements": [],
+        "applicationCount": 48,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "f7eade72b0bacad096d8308f9786e82c",
+        "recruitmentName": "文生图-质量标注",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "8",
+        "projectId": "ac3480c7-96de-49b9-95f0-150c5f756c51",
+        "projectDisplayId": "A15075",
+        "projectName": "Run",
+        "itemType": "VIDEO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 40.0,
+        "paymentStandardMax": 50.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "美学"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "tagRequirements": [],
+        "applicationCount": 443,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5e84fe4d783462883d66bff2eee098ca",
+        "recruitmentName": "餐饮、酒旅与本地生活（人评专家）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 71,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "4ba949243bf1cafa8f54a1a9a8269285",
+        "recruitmentName": "AI角色扮演测评招募（二次元ACG方向）",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "1a3230f2-f709-4aa3-bebf-6637c35620f7",
+        "projectDisplayId": "A16521",
+        "projectName": "学术科研评估",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 50.0,
+        "paymentStandardMax": 60.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "文学"
+        ],
+        "hourlyRateMin": 35.0,
+        "hourlyRateMax": 50.0,
+        "tagRequirements": [],
+        "applicationCount": 303,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "79498b1a9ab9d07948e1be36389c8f00",
+        "recruitmentName": "上海话语音采集与标注项目 质检员招募单",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "c8a768f9-c815-488f-a1c0-887ac5bebd3d",
+        "projectDisplayId": "A16526",
+        "projectName": "上海话采集标注1w条",
+        "itemType": "AUDIO",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.1,
+        "paymentStandardMax": 0.1,
+        "workDevices": [
+          "APP",
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 10.0,
+        "hourlyRateMax": 10.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 45,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "50e7e68c41c2fd70b87ebd5f789be833",
+        "recruitmentName": "3D建模需求招募",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "2ea1af93-f5f4-48c9-915f-8ddaab55c9aa",
+        "projectDisplayId": "A16519",
+        "projectName": "LML-3D建模",
+        "itemType": "MODEL",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 30.0,
+        "paymentStandardMax": 50.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 50.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 95,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "121d4133c91d0f558eda720875c9e75b",
+        "recruitmentName": "学术科研评估-工学博士",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "1a3230f2-f709-4aa3-bebf-6637c35620f7",
+        "projectDisplayId": "A16521",
+        "projectName": "学术科研评估",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 450.0,
+        "paymentStandardMax": 550.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 190.0,
+        "hourlyRateMax": 220.0,
+        "tagRequirements": [],
+        "applicationCount": 48,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "3efd488a0df573d705accd7e8d897499",
+        "recruitmentName": "教育培训（专家rubric）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 120.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 120.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 101,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "e09af3348970e644e28f8e987998c9b3",
+        "recruitmentName": "供应链（人评专家）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "金融"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 55,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "0a21e113b502e9c38120dc803d1eaa87",
+        "recruitmentName": "科技、软件与数字基础设施（人评专家）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "代码"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 124,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "008a8b80637c2dfadbbb564a6961bae5",
+        "recruitmentName": "经济管理/人文政治学术科研评审博士",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "3",
+        "projectId": "b16f1f61-cdc2-457d-ab7a-8fc66f4b063d",
+        "projectDisplayId": "A14555",
+        "projectName": "vqa-垂类专家",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 150.0,
+        "paymentStandardMax": 175.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "金融"
+        ],
+        "hourlyRateMin": 150.0,
+        "hourlyRateMax": 200.0,
+        "tagRequirements": [],
+        "applicationCount": 35,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "3e65bdbefc437681b46ff36e0adcd917",
+        "recruitmentName": "心理学AI出题设计",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "8",
+        "projectId": "ac3480c7-96de-49b9-95f0-150c5f756c51",
+        "projectDisplayId": "A15075",
+        "projectName": "Run",
+        "itemType": "VIDEO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 45.0,
+        "paymentStandardMax": 55.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "心理学"
+        ],
+        "hourlyRateMin": 45.0,
+        "hourlyRateMax": 55.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 67,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "4fb2507712516ebc13508141851bac6a",
+        "recruitmentName": "音频切分-海外采集标注",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "83574135-3934-4398-a5c2-3a79fb79fa97",
+        "projectDisplayId": "A14854",
+        "projectName": "Quaint 海外阿语英语日语数据采集标注 202611",
+        "itemType": "AUDIO",
+        "parentItemType": "DC",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 22.0,
+        "paymentStandardMax": 22.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 18.0,
+        "hourlyRateMax": 22.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 106,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "84fd0af005c64dae1f8596d1223bc2c2",
+        "recruitmentName": "东北官话方言（黑松片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 232,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "08d4c276069c457d95d860a55964a026",
+        "recruitmentName": "赣语方言（鹰弋片&宜浏片&吉茶片&怀岳片&抚广片&大通片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 82,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5d819a9b7e85dcab4815d2d33bbd3855",
+        "recruitmentName": "徽语方言（严州片&休黟片&祁婺片&旌占片&绩歙片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 40,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "568f285e9a81f60e6b4cf0c1129c87ad",
+        "recruitmentName": "江淮官话方言（泰如片&黄孝片&洪巢片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 162,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "be6c6239be44543d57ffbc78d21734c3",
+        "recruitmentName": "胶辽官话方言（青莱片&盖桓片&登连片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 107,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "71f27cf3dc929c08d751a025f22ae24f",
+        "recruitmentName": "晋语方言（张呼片&邯新片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 68,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "ed7040d7725765c1c6531cbb0cad8eb9",
+        "recruitmentName": "冀鲁官话方言（石济片&保唐片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 128,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "d956e7eb63b86ecf3695361506ad489a",
+        "recruitmentName": "客家话方言（粤台片&粤北片&于信片&铜桂片&汀州片&宁龙片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 138,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "45e2a7ffeb2749d77edbc884a068e9fc",
+        "recruitmentName": "乌兹别克语短音频转写",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "fa255392-4eb4-4d1f-b871-66f0b78b1ab4",
+        "projectDisplayId": "A14596",
+        "projectName": "SD100H采标",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 250.0,
+        "paymentStandardMax": 260.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "语言类"
+        ],
+        "hourlyRateMin": 40.0,
+        "hourlyRateMax": 40.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 57,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5b75b2c32bf64cae5003b7d62ef475b1",
+        "recruitmentName": "兰银官话方言（银吴片&金城片&河西片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 47,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "1eed895f0e17498c65f7d9c79c761b63",
+        "recruitmentName": "闽语方言（邵将片&琼文片&莆仙片&闽中片&闽南片&闽东片&闽北片&雷州片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 128,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "3b56b17f7fb666cbfae50271e330619b",
+        "recruitmentName": "平话方言（桂北平话&桂南平话）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 36,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "a1dc2d5e03da3b2d6828a10f5a306f4f",
+        "recruitmentName": "土话方言（粤北土话&湘南土话&土话粤北片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 41,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "7ccdf02b07125e9f20572c72c17ef18f",
+        "recruitmentName": "吴语方言（宣州片&太湖片&上丽片&瓯江片&金衢片&处衢片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 114,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "c7a0f3b9e896d2dd5a39c0111182caec",
+        "recruitmentName": "湘语方言（长益片&永全片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 85,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "705c9a4b109e5832cadd3bd416d2e392",
+        "recruitmentName": "西南官话方言（云南片&西蜀片&湖广片&桂柳片&川黔片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 569,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "d6c1ed922a5d51ae8184323c5a06a4af",
+        "recruitmentName": "中原官话（兖菏片&信蚌片&商阜片&秦陇片&陇中片&河州片&关中片）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "63a19f05-84cd-42ab-afdc-94bf6939d886",
+        "projectDisplayId": "A16460",
+        "projectName": "千城方言人检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "PC",
+          "iPad",
+          "APP"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 363,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "8b4864558664d3fd3cb54bbf00bcde9c",
+        "recruitmentName": "芯片设计、市场营销-ai出题",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "d9b3f5a4-a64b-4d4b-ae6a-25dbf663fa73",
+        "projectDisplayId": "A16483",
+        "projectName": "Dayjob 多领域",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 100.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 25,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "cf5fb7014b0277d15ef51cd6243fa6e4",
+        "recruitmentName": "前端 UI 设计与交互评测",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "8",
+        "projectId": "60690dc6-2d73-48d4-b461-9ad71d1facfa",
+        "projectDisplayId": "A16470",
+        "projectName": "小红书+Agent Trace轨迹检查（全职）",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 50.0,
+        "paymentStandardMax": 59.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "代码"
+        ],
+        "hourlyRateMin": 50.0,
+        "hourlyRateMax": 59.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 188,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "17580e5a5290c3a21c24004c4e8b0432",
+        "recruitmentName": "能源、公用事业与环保-高经济价值出题",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "14055500-b0b2-44f4-93da-285b3e8b991b",
+        "projectDisplayId": "A16450",
+        "projectName": "高经济rubric-wzy",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 1800.0,
+        "paymentStandardMax": 1850.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 150.0,
+        "hourlyRateMax": 200.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 48,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "992276d5b1cece1cfa9da0be0a2985ef",
+        "recruitmentName": "建筑、地产与物业服务-高经济价值出题",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "14055500-b0b2-44f4-93da-285b3e8b991b",
+        "projectDisplayId": "A16450",
+        "projectName": "高经济rubric-wzy",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 1800.0,
+        "paymentStandardMax": 1850.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 150.0,
+        "hourlyRateMax": 200.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 143,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "70734e6232faea61d09407fd32ddd078",
+        "recruitmentName": "农业与食品产业链-高经济价值出题",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "14055500-b0b2-44f4-93da-285b3e8b991b",
+        "projectDisplayId": "A16450",
+        "projectName": "高经济rubric-wzy",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 1800.0,
+        "paymentStandardMax": 1850.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 150.0,
+        "hourlyRateMax": 200.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 41,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "50f2057793b19d02a983de98079060ad",
+        "recruitmentName": "制造与工业-高经济价值出题",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "14055500-b0b2-44f4-93da-285b3e8b991b",
+        "projectDisplayId": "A16450",
+        "projectName": "高经济rubric-wzy",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 1800.0,
+        "paymentStandardMax": 1850.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 150.0,
+        "hourlyRateMax": 200.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 66,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "cbe8445ee1ff3d04ddf69f2e4bfae89d",
+        "recruitmentName": "胶辽&东北重口音方言采集",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "3f27fe08-9d6b-41cc-a9b6-b66cce1969f8",
+        "projectDisplayId": "A15359",
+        "projectName": "模型专家项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 20.0,
+        "paymentStandardMax": 30.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 20.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 179,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "777cd32aee49d70c56def7e8556e6afb",
+        "recruitmentName": "专业咨询服务（人评专家）",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 90,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "bc8cbd61b9181bbe46dc79ba6afbfe52",
+        "recruitmentName": "农业与食品产业链 （人评专家）",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 33,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "43c6d80f862ef7e428e16b7e9c470277",
+        "recruitmentName": "马鞍山地区方言经验",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6f5ce91e-400c-45f6-8c94-34c0755677cd",
+        "projectDisplayId": "A15846",
+        "projectName": "皖南方言ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.2,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 16.0,
+        "hourlyRateMax": 20.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 91,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "40c35e1c56bcc487f9b90f9aec27ac74",
+        "recruitmentName": "宣城地区方言经验",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6f5ce91e-400c-45f6-8c94-34c0755677cd",
+        "projectDisplayId": "A15846",
+        "projectName": "皖南方言ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.2,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 16.0,
+        "hourlyRateMax": 20.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 43,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "6fca6da5a00baf2fb2b4234aae6ecb40",
+        "recruitmentName": "黄山地区方言经验",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6f5ce91e-400c-45f6-8c94-34c0755677cd",
+        "projectDisplayId": "A15846",
+        "projectName": "皖南方言ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.2,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 16.0,
+        "hourlyRateMax": 20.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 35,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "ec20b5331c58ddca34fe5310f30e4923",
+        "recruitmentName": "R2V caption质检专家招募",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "f4390c54-a81e-4cd3-9411-993e7bd6c831",
+        "projectDisplayId": "A15785",
+        "projectName": "影视构图数据标注",
+        "itemType": "VIDEO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 40.0,
+        "paymentStandardMax": 60.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "美学"
+        ],
+        "hourlyRateMin": 40.0,
+        "hourlyRateMax": 60.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "FAST_APPROVAL"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 381,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "09d8b498e60aaea4ed88ca2ac4ec67f5",
+        "recruitmentName": "QTCaption人声修正标注-英文",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "c9eb6105-c25f-4401-bc77-3bc1415e3ad6",
+        "projectDisplayId": "A16398",
+        "projectName": "QTCaption人声修正标注",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 9.0,
+        "paymentStandardMax": 10.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 194,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "bad6f33039f6ccd434b5efb99cbb017d",
+        "recruitmentName": "人文社科-难例数据构建",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "520d44aa-24d0-4fdb-b14e-1b7c38cb5bac",
+        "projectDisplayId": "A14639",
+        "projectName": "难例数据项目",
+        "itemType": "TEXT",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 400.0,
+        "paymentStandardMax": 400.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "文学"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 153,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "76cb921aa7835dd6b56d369d217f5840",
+        "recruitmentName": "工程类-难例数据构建",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "520d44aa-24d0-4fdb-b14e-1b7c38cb5bac",
+        "projectDisplayId": "A14639",
+        "projectName": "难例数据项目",
+        "itemType": "TEXT",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 400.0,
+        "paymentStandardMax": 400.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 114,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "9cb45e2072225842a1b511d1039ee415",
+        "recruitmentName": "医疗-难例数据构建",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "520d44aa-24d0-4fdb-b14e-1b7c38cb5bac",
+        "projectDisplayId": "A14639",
+        "projectName": "难例数据项目",
+        "itemType": "TEXT",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 400.0,
+        "paymentStandardMax": 400.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "医疗"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 108,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "6011799afece7b182eba1643ec9d606a",
+        "recruitmentName": "query图采集",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "3",
+        "projectId": "f587d224-3cc9-4084-954f-4ff399ac2c60",
+        "projectDisplayId": "A13831",
+        "projectName": "Aragorn AC基模PT数据标注_Betty_202602",
+        "itemType": "VIDEO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.8,
+        "paymentStandardMax": 1.0,
+        "workDevices": [
+          "APP"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 20.0,
+        "hourlyRateMax": 25.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 146,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "e8d7f81520d176cd66dd366f315fcac1",
+        "recruitmentName": "泰语录制36句",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "b8c1fbd4-534b-4b33-8282-a61631060b63",
+        "projectDisplayId": "A13606",
+        "projectName": "8国唤醒词录音项目",
+        "itemType": "AUDIO",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.5,
+        "paymentStandardMax": 0.8,
+        "workDevices": [
+          "APP"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "语言类"
+        ],
+        "hourlyRateMin": 18.0,
+        "hourlyRateMax": 25.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 175,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "334499b3ccaaf86b398ea1641e52e8ad",
+        "recruitmentName": "生物方向-skills质检",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "0d903d38-1666-4114-b0fb-e7a9b8d8b3bf",
+        "projectDisplayId": "A16353",
+        "projectName": "Bio-skills质检",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 40.0,
+        "paymentStandardMax": 60.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "生物"
+        ],
+        "hourlyRateMin": 40.0,
+        "hourlyRateMax": 60.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 31,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "0b04cca253dfe158835358101b3ec758",
+        "recruitmentName": "铜陵地区方言经验",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6f5ce91e-400c-45f6-8c94-34c0755677cd",
+        "projectDisplayId": "A15846",
+        "projectName": "皖南方言ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.2,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 16.0,
+        "hourlyRateMax": 20.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 64,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "c506a43af8a63459af0a9edfef48ecba",
+        "recruitmentName": "芜湖地区方言经验",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6f5ce91e-400c-45f6-8c94-34c0755677cd",
+        "projectDisplayId": "A15846",
+        "projectName": "皖南方言ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.2,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 16.0,
+        "hourlyRateMax": 20.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 86,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "42c5c2f47d7893f423f517974f6a5277",
+        "recruitmentName": "Unity/UE5 游戏类 需求",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "79decd33-f397-4011-98c6-1082ad01adde",
+        "projectDisplayId": "A16305",
+        "projectName": "Unity/Rhino GT 产物需求",
+        "itemType": "TEXT",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 200.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 50.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 88,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "22f4b0808dc03ef77093a82f4864b958",
+        "recruitmentName": "视频剪辑模型真实用户体验需求-人员储备招募",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6711d361-64bf-4df1-b7bc-f65e1fce7445",
+        "projectDisplayId": "A15365",
+        "projectName": "双工采标B1",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.0,
+        "paymentStandardMax": 1.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 45.0,
+        "tagRequirements": [],
+        "applicationCount": 553,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "a3ab95aece63a65f033ad0ec42544629",
+        "recruitmentName": "池州话方言经验",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "6f5ce91e-400c-45f6-8c94-34c0755677cd",
+        "projectDisplayId": "A15846",
+        "projectName": "皖南方言ASR",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.2,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 16.0,
+        "hourlyRateMax": 20.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 49,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "2aa3f86a1e370922990989b0af1ddaf6",
+        "recruitmentName": "空间一致性",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "5c149703-b31f-4b1a-8b48-12ded755ca9a",
+        "projectDisplayId": "A16257",
+        "projectName": "空间一致性",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 3.0,
+        "paymentStandardMax": 3.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "美学"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 30.0,
+        "tagRequirements": [],
+        "applicationCount": 315,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "22a9fbb75c3d6af2d97485b9c9997c6e",
+        "recruitmentName": "福州话音频转写",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "ea3d9fb3-fb6a-4aec-9d36-69dc145cc150",
+        "projectDisplayId": "A16232",
+        "projectName": "Bryant-FZH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 200.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 45.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 130,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "bdc5671de1d4eb867b91b02568a2528d",
+        "recruitmentName": "南通话-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "10304056-50d4-41cc-9ae5-8062a49b175a",
+        "projectDisplayId": "A16220",
+        "projectName": "Bryant-NTH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 89,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "cf3d3a125ad966ab1aebbe6022572679",
+        "recruitmentName": "广东湛江话音频转写",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "2c8384c8-18c9-4da8-ad7a-43366e8abe02",
+        "projectDisplayId": "A16225",
+        "projectName": "Bryant-ZJH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 200.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 45.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 187,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "8979e88aa37155a7f27b93f586a68367",
+        "recruitmentName": "海口话音频转写",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "759b43c3-0196-40fa-946c-59f05afebdf7",
+        "projectDisplayId": "A16224",
+        "projectName": "Bryant-HKH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 200.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 45.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 114,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "13374bd9593867e238ba0605d9dc75b9",
+        "recruitmentName": "上饶话转写标注",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "cd9d15a5-98b6-48f9-acfd-b8b716e9f538",
+        "projectDisplayId": "A16230",
+        "projectName": "Bryant-SRH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 35.0,
+        "hourlyRateMax": 45.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 135,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "248d9261a227eea9967838ad49311d83",
+        "recruitmentName": "金华话-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "dbaad60a-69ec-4a6d-a9b5-8554dcb064ed",
+        "projectDisplayId": "A16223",
+        "projectName": "Bryant-JHH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 99,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "75e19a85f60e18e1fcf2a72c0648f8f7",
+        "recruitmentName": "常州话-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "358702e3-6103-430e-aa91-a6bea27e1d2d",
+        "projectDisplayId": "A16227",
+        "projectName": "Bryant-CZH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 99,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "906bf4d9819ff1373c65b4067e308757",
+        "recruitmentName": "连云港-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "8c5dfa89-51a3-43dd-9c95-8500d62ab3d9",
+        "projectDisplayId": "A16219",
+        "projectName": "Bryant-LYGH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 120,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "63cd51457d81d7433729ac673a12b093",
+        "recruitmentName": "盐城话-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "65c4aba9-4a99-4ae2-9e40-661b3a0b12d0",
+        "projectDisplayId": "A16229",
+        "projectName": "Bryant-YCH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "iPad",
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 25.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 120,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "82f28cf422b8fccc7c410e3fd8860a64",
+        "recruitmentName": "无锡话-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "217a451e-2868-475b-96e3-57fb7c4097e2",
+        "projectDisplayId": "A16233",
+        "projectName": "Bryant-WXH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 136,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "dd5fa4f9d114c5ae463072b5f7bf8c5f",
+        "recruitmentName": "赣州客家话转写标注",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "20413cf6-15d7-47d3-aa01-a4843b8f45b0",
+        "projectDisplayId": "A16242",
+        "projectName": "Bryant-GZH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_EFFICIENT_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 35.0,
+        "hourlyRateMax": 45.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 181,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "768d6611b1bf3bbd05c2428df8d84906",
+        "recruitmentName": "嘉兴话-双人音频质检",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "a54496eb-8757-4858-ada2-93a25ac6d08d",
+        "projectDisplayId": "A16237",
+        "projectName": "Bryant-JXH-双人对话",
+        "itemType": "AUDIO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 150.0,
+        "workDevices": [
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "PLATFORM_PREFERRED",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 98,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "30cffff97617e9891abc85e3815b7163",
+        "recruitmentName": "专家访谈-电商",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "5bc5a751-8298-4aa9-879e-e9e29dd94b62",
+        "projectDisplayId": "A16185",
+        "projectName": "专家访谈",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 500.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 500.0,
+        "hourlyRateMax": 2000.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 136,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "21d892aa6eff0e459851a5fe4b3891ba",
+        "recruitmentName": "增长营销（人评专家）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 109,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "9117305555d2608fedc3cf8f85bf73e9",
+        "recruitmentName": "专家访谈-芯片/半导体",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "5bc5a751-8298-4aa9-879e-e9e29dd94b62",
+        "projectDisplayId": "A16185",
+        "projectName": "专家访谈",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 500.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 500.0,
+        "hourlyRateMax": 2000.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 30,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "a720d98eb20a4159006f1f84d0e1f4b7",
+        "recruitmentName": "招募3D建模-技术顾问",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "3",
+        "projectId": "28380d5b-06e7-47ee-b02c-34ad2462499d",
+        "projectDisplayId": "A9821",
+        "projectName": "Minnie  包人头项目",
+        "itemType": "VIDEO",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 30.0,
+        "paymentStandardMax": 30.0,
+        "workDevices": [
+          "PC",
+          "APP",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 30.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 45,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "d0883559ec30052a7c5b9d4def50b6fb",
+        "recruitmentName": "专家访谈-设计",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "5bc5a751-8298-4aa9-879e-e9e29dd94b62",
+        "projectDisplayId": "A16185",
+        "projectName": "专家访谈",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 500.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "美学"
+        ],
+        "hourlyRateMin": 500.0,
+        "hourlyRateMax": 2000.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 76,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "c413b0a83c8b0a21990407ef899efb81",
+        "recruitmentName": "建筑、地产与物业服务（人评专家）",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 128,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "ac8396ad275eba2f16611eb27d96b36a",
+        "recruitmentName": "deepsearch专家招募",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "07746292-649b-4042-85df-fa497fec9638",
+        "projectDisplayId": "A16069",
+        "projectName": "Deep Research",
+        "itemType": "QUESTION",
+        "parentItemType": "DC",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 700.0,
+        "paymentStandardMax": 1000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "生物"
+        ],
+        "hourlyRateMin": 100.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 55,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5b56dac95153ee8530789e4134b21f1f",
+        "recruitmentName": "医疗与生命科学（人评专家）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 127,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "2d6516de2fda0df8aee3e524c7b2c718",
+        "recruitmentName": "UE5 Game 工程素材 产物采集",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "5",
+        "projectId": "413aada6-6b9b-42c7-a63d-31767476a7c8",
+        "projectDisplayId": "A16083",
+        "projectName": "UE5 Game GT 产物供应商试标需求",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.0,
+        "paymentStandardMax": 0.1,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "代码"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 50.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 67,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "797fcc528b432703c40cd45197d3c9df",
+        "recruitmentName": "游戏交互/动画视觉/UI/UX/ Figma/UE5/视频白模/Rhino专家",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "b45e41b6-c9e2-4210-b878-15814c60bafd",
+        "projectDisplayId": "A16087",
+        "projectName": "Figma GT 产物供应商试标需求",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 167,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5146f6c23388c0a1ce7c6aafc92f39ef",
+        "recruitmentName": "制造与工业（人评专家）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 156,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "44ba6afbc2b4d018f681116bb27fb68c",
+        "recruitmentName": "能源、公用事业与环保（人评专家）",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "4",
+        "projectId": "2647fa3b-a044-4a78-b17b-e04c1b89fdc6",
+        "projectDisplayId": "A16005",
+        "projectName": "CAD项目",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 130.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 75.0,
+        "hourlyRateMax": 100.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 90,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "dd993d29e74e38ac9aa09d4c52c3e86c",
+        "recruitmentName": "创意内容与传媒文娱",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "b0d30f90-3968-4344-b40b-98e1cde60d65",
+        "projectDisplayId": "A15901",
+        "projectName": "Work多领域-行业专家招募",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 80.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 432,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "d4bcb6ebb7e2112c8970db14259150fc",
+        "recruitmentName": "技术服务与科学研究",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "b0d30f90-3968-4344-b40b-98e1cde60d65",
+        "projectDisplayId": "A15901",
+        "projectName": "Work多领域-行业专家招募",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 80.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 476,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "a007b0839488b9e61567feeb403c594f",
+        "recruitmentName": "理工技术与工程实现",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "b0d30f90-3968-4344-b40b-98e1cde60d65",
+        "projectDisplayId": "A15901",
+        "projectName": "Work多领域-行业专家招募",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 100.0,
+        "paymentStandardMax": 300.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 80.0,
+        "hourlyRateMax": 150.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 374,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "4e224350c15f41d495768c7c197921a1",
+        "recruitmentName": "富文本图片标注",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "d857e77c-b1ca-4414-aa54-874343e2d613",
+        "projectDisplayId": "A16017",
+        "projectName": "富文本实拍数据库 OCR",
+        "itemType": "IMG",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.2,
+        "paymentStandardMax": 0.25,
+        "workDevices": [
+          "PC",
+          "iPad",
+          "APP"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 20.0,
+        "hourlyRateMax": 25.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "BEGINNER_FRIENDLY"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 223,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "8cb0412e7d30c4f7b3d589b9294282f8",
+        "recruitmentName": "方言评测POC - 黄山话",
+        "recruitmentStatus": "PAUSE",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "3f2ea246-6001-40d8-8275-e55c77c8a8ee",
+        "projectDisplayId": "A15518",
+        "projectName": "AC_ 文本_Text_LLM_Paul",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 0.8,
+        "paymentStandardMax": 1.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "中国方言"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 35.0,
+        "operationalTags": [
+          "PLATFORM_PREFERRED"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 76,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "29b15b27e23a799df974c416ddad16c6",
+        "recruitmentName": "大连地区高血压被试者招募",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "fe36a931-0f5d-4965-92d3-6b083f3befbe",
+        "projectDisplayId": "A13923",
+        "projectName": "Henry多场景运动血压数据采集",
+        "itemType": "QUESTION",
+        "parentItemType": "DC",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 30.0,
+        "paymentStandardMax": 80.0,
+        "workDevices": [
+          "APP",
+          "PC",
+          "iPad"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "医疗"
+        ],
+        "hourlyRateMin": 30.0,
+        "hourlyRateMax": 40.0,
+        "operationalTags": [
+          "FAST_APPROVAL",
+          "BEGINNER_FRIENDLY",
+          "REFERRAL_BONUS"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 207,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5a08650c32f0ddfa72aeeb469b8d582f",
+        "recruitmentName": "工业/嵌入式/IoT Agent评测集",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "baa69e1a-dfff-45a4-92c6-b4899861ef8d",
+        "projectDisplayId": "A15891",
+        "projectName": "访谈类项目",
+        "itemType": "QUESTION",
+        "parentItemType": "DC",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 1500.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "代码"
+        ],
+        "hourlyRateMin": 1500.0,
+        "hourlyRateMax": 2000.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 82,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "6f5e9fd59f9a910318d50010b462345e",
+        "recruitmentName": "设计专家",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "baa69e1a-dfff-45a4-92c6-b4899861ef8d",
+        "projectDisplayId": "A15891",
+        "projectName": "访谈类项目",
+        "itemType": "QUESTION",
+        "parentItemType": "DC",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 1500.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "美学"
+        ],
+        "hourlyRateMin": 1500.0,
+        "hourlyRateMax": 2000.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 71,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "08004ad149e4d27cf3ed34497446cdf4",
+        "recruitmentName": "量化交易工程师-访谈",
+        "recruitmentStatus": "COMPLETED",
+        "description": "<p>Sanitized example description.</p>",
+        "projectId": "baa69e1a-dfff-45a4-92c6-b4899861ef8d",
+        "projectDisplayId": "A15891",
+        "projectName": "访谈类项目",
+        "itemType": "QUESTION",
+        "parentItemType": "DC",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 1500.0,
+        "paymentStandardMax": 2000.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "代码"
+        ],
+        "hourlyRateMin": 1500.0,
+        "hourlyRateMax": 2000.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 18,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "8b4a988f5574065d707e61de7f1ebc66",
+        "recruitmentName": "音乐类人员储备（快速加入项目）",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "2",
+        "projectId": "a328d55f-4bca-4725-9d12-2cd91db8e075",
+        "projectDisplayId": "A11629",
+        "projectName": "资源储备",
+        "itemType": "MODEL",
+        "parentItemType": "DA",
+        "paymentType": "BY_TIME",
+        "paymentStandardMin": 20.0,
+        "paymentStandardMax": 120.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "音乐"
+        ],
+        "hourlyRateMin": 20.0,
+        "hourlyRateMax": 120.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "FAST_APPROVAL"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 695,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      },
+      {
+        "recruitmentId": "5540db8a33f3a4890717aae9a9bc5031",
+        "recruitmentName": "理学/农学 科研专家rubric项目【限985博2及以上】",
+        "recruitmentStatus": "RUNNING",
+        "description": "<p>Sanitized example description.</p>",
+        "minWorkTime": "2",
+        "projectId": "e3b8b0dd-f8b8-4d60-a573-b994244d7d30",
+        "projectDisplayId": "A15705",
+        "projectName": "教育评测集",
+        "itemType": "TEXT",
+        "parentItemType": "DA",
+        "paymentType": "BY_COUNT",
+        "paymentStandardMin": 200.0,
+        "paymentStandardMax": 500.0,
+        "workDevices": [
+          "PC"
+        ],
+        "isLegacy": false,
+        "rowFlag": false,
+        "domains": [
+          "其它"
+        ],
+        "hourlyRateMin": 150.0,
+        "hourlyRateMax": 200.0,
+        "operationalTags": [
+          "DOMAIN_EXPERT",
+          "RICH_BUDGET"
+        ],
+        "tagRequirements": [],
+        "applicationCount": 113,
+        "applicationCandidates": [
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          },
+          {
+            "avatar": "",
+            "uniqueName": "AB***CD",
+            "displayName": "A"
+          }
+        ]
+      }
+    ],
+    "totalElements": 224,
+    "pageSize": 100,
+    "currentPage": 0,
+    "totalPages": 3
+  },
+  "traceId": "sanitized-fixture",
+  "time": "2026-11-20T14:31:25.000136Z"
+}

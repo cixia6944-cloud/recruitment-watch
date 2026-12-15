@@ -1,5 +1,11 @@
 # Recruitment Board Watch
 
+> **Archived:** This repository has been archived and superseded by
+> [cixia6944-cloud/job-watch](https://github.com/cixia6944-cloud/job-watch),
+> which provides a superset of this tool's functionality with a generic
+> Source/Scorer/Notifier architecture and CI tests. This repository is kept for
+> historical reference.
+
 A personal-use change monitor for a recruitment board. It stores complete
 snapshots, compares each run with the previous snapshot, and highlights newly
 available PC work that matches a configurable keyword list.
